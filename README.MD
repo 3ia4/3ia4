@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://imgur.com/a/CNEiL5n" width="100%">
+  <img src="https://i.imgur.com/BZN5XF2.png" alt="Profile Banner" width="100%">
 </p>
 
 # 💫 About Me:
